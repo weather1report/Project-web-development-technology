@@ -157,7 +157,6 @@ import IconSwap from '@/components/icons/IconSwap.vue';
 }
 
 .date-input {
-
   margin: 0 17px;
   width: 139px;
 }
@@ -198,7 +197,7 @@ import IconSwap from '@/components/icons/IconSwap.vue';
 
 .wrapper {
     height: 600px;
-    background-image: url('backgroundHome.png');
+    background-image: url('/backgroundHome.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
