@@ -73,20 +73,20 @@ import IconSwap from '@/components/icons/IconSwap.vue';
     </div>
 
     <div class="container popular">
-        <p>Популярне направления</p>
-        <RouterLink href="/">
+        <p>Популярные направления</p>
+        <RouterLink to="/">
             Екатеринбург - Москва
             <div class="price">от 4000 <IconRuble></IconRuble> </div>
         </RouterLink>
-        <RouterLink href="/">
+        <RouterLink to="/">
             Москва - Санкт-Петербург
             <div class="price">от 4000 <IconRuble></IconRuble> </div>
         </RouterLink>
-        <RouterLink href="/">
+        <RouterLink to="/">
             Владивосток - Москва
             <div class="price">от 4000 <IconRuble></IconRuble> </div>
         </RouterLink>
-        <RouterLink href="/">
+        <RouterLink to="/">
             Казань - Екатеринбург
             <div class="price">от 4000 <IconRuble></IconRuble> </div>
         </RouterLink>
