@@ -1,0 +1,12 @@
+<template>
+    <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4_108)">
+<path d="M7.71875 8.94791L12.5 13.7187L17.2812 8.94791L18.75 10.4167L12.5 16.6667L6.25 10.4167L7.71875 8.94791Z" fill="black"/>
+</g>
+<defs>
+<clipPath id="clip0_4_108">
+<rect width="25" height="25" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+</template>

@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.container {
+    width: 1110px;
+    margin: 0 auto;
+}
+
+
+
+input {
+  border: none;
+  outline: none;
+}
+
+.back-bnt {
+    font-size: 20px;
+    color: #727272;
+    display: flex;
+    flex-direction: row;
+    gap: 11px;
+}
+
+.back-bnt:hover {
+    color: black;
+}
+
+input[type="radio"] {
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border: 1px solid black;
+  border-radius: 50%;
+  margin: 0 7px 0 0;
+  outline: none;
+}
+
+input[type="radio"]:checked {
+  background: black;
+}
+
+.v-line {
+    border-left:1px solid black; height:100%;
+}
+.g-line {
+    border-top:1px solid black; width:100%;
+}
+
+@media (max-width: 1110px) {
+    .container {
+        width: 256px;
+    }
+
+    .back-bnt {
+        font-size: 15px;
+        gap: 0;
+        height: 18px;
+    }
+}
